@@ -1,0 +1,10 @@
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a19"},"user_id":1,"date":{"$date":"2020-10-16T00:00:00Z"},"status":"absent"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1a"},"user_id":2,"date":{"$date":"2020-10-18T00:00:00Z"},"status":"present"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1b"},"user_id":3,"date":{"$date":"2020-10-20T00:00:00Z"},"status":"absent"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1c"},"user_id":4,"date":{"$date":"2020-10-22T00:00:00Z"},"status":"present"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1d"},"user_id":5,"date":{"$date":"2020-10-25T00:00:00Z"},"status":"absent"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1e"},"user_id":6,"date":{"$date":"2020-10-26T00:00:00Z"},"status":"present"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a1f"},"user_id":7,"date":{"$date":"2020-10-27T00:00:00Z"},"status":"absent"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a20"},"user_id":8,"date":{"$date":"2020-10-28T00:00:00Z"},"status":"present"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a21"},"user_id":9,"date":{"$date":"2020-10-29T00:00:00Z"},"status":"absent"}
+{"_id":{"$oid":"697cb2c74c2f27e30fa68a22"},"user_id":10,"date":{"$date":"2020-10-30T00:00:00Z"},"status":"present"}

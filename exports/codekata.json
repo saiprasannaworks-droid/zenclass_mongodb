@@ -1,0 +1,10 @@
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a0f"},"user_id":1,"problems_solved":120}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a10"},"user_id":2,"problems_solved":90}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a11"},"user_id":3,"problems_solved":150}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a12"},"user_id":4,"problems_solved":80}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a13"},"user_id":5,"problems_solved":60}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a14"},"user_id":6,"problems_solved":110}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a15"},"user_id":7,"problems_solved":95}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a16"},"user_id":8,"problems_solved":130}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a17"},"user_id":9,"problems_solved":70}
+{"_id":{"$oid":"697cb2bf4c2f27e30fa68a18"},"user_id":10,"problems_solved":140}

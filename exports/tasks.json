@@ -1,0 +1,7 @@
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a2b"},"user_id":1,"task_name":"JS Task","date":{"$date":"2020-10-16T00:00:00Z"},"submitted":false}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a2c"},"user_id":2,"task_name":"React Task","date":{"$date":"2020-10-18T00:00:00Z"},"submitted":true}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a2d"},"user_id":3,"task_name":"Node Task","date":{"$date":"2020-10-20T00:00:00Z"},"submitted":false}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a2e"},"user_id":4,"task_name":"Mongo Task","date":{"$date":"2020-10-22T00:00:00Z"},"submitted":true}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a2f"},"user_id":5,"task_name":"API Task","date":{"$date":"2020-10-25T00:00:00Z"},"submitted":false}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a30"},"user_id":6,"task_name":"Auth Task","date":{"$date":"2020-10-26T00:00:00Z"},"submitted":true}
+{"_id":{"$oid":"697cb2d24c2f27e30fa68a31"},"user_id":7,"task_name":"Deployment Task","date":{"$date":"2020-10-27T00:00:00Z"},"submitted":false}

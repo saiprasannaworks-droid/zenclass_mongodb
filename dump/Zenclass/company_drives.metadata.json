@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"b032dac9a38a4ce3989896d2f2e7c595","collectionName":"company_drives","type":"collection"}

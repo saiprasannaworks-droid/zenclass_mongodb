@@ -1,0 +1,5 @@
+{"_id":{"$oid":"697cb2d84c2f27e30fa68a32"},"company_name":"Google","date":{"$date":"2020-10-16T00:00:00Z"},"students_appeared":[1,3,5]}
+{"_id":{"$oid":"697cb2d84c2f27e30fa68a33"},"company_name":"Amazon","date":{"$date":"2020-10-20T00:00:00Z"},"students_appeared":[2,4,6]}
+{"_id":{"$oid":"697cb2d84c2f27e30fa68a34"},"company_name":"Flipkart","date":{"$date":"2020-10-25T00:00:00Z"},"students_appeared":[7,8]}
+{"_id":{"$oid":"697cb2d84c2f27e30fa68a35"},"company_name":"Zoho","date":{"$date":"2020-11-01T00:00:00Z"},"students_appeared":[9,10]}
+{"_id":{"$oid":"697cb2d84c2f27e30fa68a36"},"company_name":"TCS","date":{"$date":"2020-10-30T00:00:00Z"},"students_appeared":[1,2,3]}
